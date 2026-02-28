@@ -1,0 +1,5 @@
+root_path: "/data/media"
+database_path: "./data/files.db"
+scan_on_start: true
+enable_watcher: true
+max_results: 200
